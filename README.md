@@ -101,6 +101,9 @@ fieldset {
 
 ### Dropdown
 
+> [!NOTE]
+> A teacher has mentioned they prefer people not to use dropdown since it hinders the way they read ILOs.
+
 ```html
 <details>
 
